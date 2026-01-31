@@ -1,0 +1,150 @@
+.page {
+    padding-top: 100px;
+    min-height: 100vh;
+}
+
+.hero {
+    background-color: var(--color-red);
+    color: var(--color-white);
+    padding: 6rem 2rem;
+    text-align: center;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.title {
+    font-family: var(--font-heading);
+    font-size: clamp(3rem, 6vw, 5rem);
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+    letter-spacing: 6px;
+}
+
+.subtitle {
+    font-size: 1.25rem;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto 3rem;
+    opacity: 0.95;
+}
+
+.actions {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.btnPrimary {
+    background-color: var(--color-white);
+    color: var(--color-red);
+    padding: 1rem 2.5rem;
+    border-radius: 3rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    transition: transform 0.2s;
+}
+
+.btnPrimary:hover {
+    transform: scale(1.05);
+}
+
+.btnSecondary {
+    border: 2px solid var(--color-white);
+    color: var(--color-white);
+    padding: 1rem 2.5rem;
+    border-radius: 3rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    transition: background 0.2s;
+}
+
+.btnSecondary:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.contentSection {
+    padding: 6rem 2rem;
+    background-color: var(--color-white);
+    color: var(--color-black);
+}
+
+.gridTwo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    margin-bottom: 5rem;
+}
+
+.infoBlock h2 {
+    font-family: var(--font-heading);
+    text-transform: uppercase;
+    color: var(--color-black);
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    letter-spacing: 6px;
+}
+
+.infoBlock ul {
+    list-style: none;
+}
+
+.infoBlock ul li {
+    margin-bottom: 1rem;
+    padding-left: 1.5rem;
+    position: relative;
+    font-size: 1.1rem;
+}
+
+.infoBlock ul li::before {
+    content: "•";
+    color: var(--color-red);
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+.detailsBox {
+    background-color: #f8f8f8;
+    padding: 3rem;
+    border-radius: 1rem;
+    text-align: center;
+}
+
+.detailsBox h3 {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+    letter-spacing: 6px;
+}
+
+.detailsGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.detailItem h4 {
+    font-size: 1rem;
+    text-transform: uppercase;
+    color: var(--color-grey);
+    margin-bottom: 0.5rem;
+}
+
+.detailItem p {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--color-black);
+}
+
+@media (max-width: 768px) {
+
+    .gridTwo,
+    .detailsGrid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+}

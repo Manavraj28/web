@@ -1,0 +1,63 @@
+.section {
+    padding: 6rem 2rem;
+    background-color: #F8F8F8;
+    /* Light grey for contrast */
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.title {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    color: var(--color-black);
+    text-transform: uppercase;
+    letter-spacing: 6px;
+}
+
+.address {
+    font-size: 1.2rem;
+    color: var(--color-grey);
+    line-height: 1.6;
+}
+
+.mapBtn {
+    display: inline-block;
+    padding: 1rem 2rem;
+    background-color: var(--color-black);
+    color: white;
+    text-transform: uppercase;
+    font-weight: 700;
+    border-radius: 2rem;
+    width: fit-content;
+}
+
+.mapWrapper {
+    height: 400px;
+    background-color: #eee;
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .mapWrapper {
+        height: 300px;
+    }
+}

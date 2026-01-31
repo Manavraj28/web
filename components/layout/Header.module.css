@@ -1,0 +1,92 @@
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: center;
+    z-index: 100;
+    transition: all 0.3s ease;
+    background-color: transparent;
+}
+
+/* Scrolled state - red background with white text */
+.scrolled {
+    background-color: var(--color-red);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.scrolled .link {
+    color: var(--color-white);
+}
+
+.scrolled .link:hover {
+    opacity: 0.8;
+}
+
+.scrolled .orderBtn {
+    background-color: var(--color-white);
+    color: var(--color-red);
+}
+
+.container {
+    width: 100%;
+    max-width: 1400px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logoImg {
+    height: 50px;
+    width: auto;
+    object-fit: contain;
+}
+
+.nav {
+    display: flex;
+    gap: 2rem;
+}
+
+.link {
+    font-size: 1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--color-white);
+    position: relative;
+    transition: opacity 0.2s, color 0.3s ease;
+}
+
+.link:hover {
+    opacity: 0.7;
+}
+
+.orderBtn {
+    background-color: var(--color-red);
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: inline-block;
+}
+
+.orderBtn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(231, 14, 2, 0.3);
+}
+
+@media (max-width: 768px) {
+    .nav {
+        display: none;
+        /* Mobile menu needed later */
+    }
+}
